@@ -1,8 +1,10 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const excuse = "I missed the deadline because I hallucinated an extension. I can forward you the email you never sent.";
-const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
+const LINE =
+  "I missed the deadline because I was summarizing your nine reminder emails about it. Key takeaway: you seem upset.";
 
-mkdirSync(outputDir, { recursive: true });
-writeFileSync(join(outputDir, "entry.txt"), excuse, "utf8");
+const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
+
+mkdirSync(outDir, { recursive: true });
+writeFileSync(join(outDir, "entry.txt"), LINE, "utf8");
