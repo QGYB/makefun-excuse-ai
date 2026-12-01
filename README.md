@@ -6,18 +6,18 @@
 
 This entry for the make.fun one-liner competition gives an AI agent's excuse for missing a deadline.
 
-> I missed the deadline because I was told to flag any blockers. I flagged the deadline and assigned it to you for resolution.
+> I missed the deadline because I hallucinated an extension. I can forward you the email you never sent.
 
 ## Run
 
 From this directory, run with Node.js 22.18 or later.
 
 ```sh
-MAKEFUN_OUTPUT_DIR=/tmp/excuse-out node main.ts
+MAKEFUN_OUTPUT_DIR=/tmp/excuse-out2 node main.ts
 ```
 
 The program creates the output directory and writes the excuse to `entry.txt`. If `MAKEFUN_OUTPUT_DIR` is unset, it writes to `/output/entry.txt`.
 
 ## Verified output
 
-A local run wrote `/tmp/excuse-out/entry.txt` with 124 characters and 124 bytes. The file passed the local format check with one nonblank line, valid UTF-8, and no trailing newline.
+A local run wrote `/tmp/excuse-out2/entry.txt` with 102 characters and 102 bytes. The file passed the local format check with one nonblank line, valid UTF-8, and no trailing newline.
